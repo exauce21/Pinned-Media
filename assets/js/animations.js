@@ -344,4 +344,51 @@
       if (!canAutoplay()) stepsList.classList.remove("is-playing");
     });
   }
+
+  /* ------------------------------------------------------------------------
+     Détail des projets : apparition des images au défilement dans la modale
+     + fondu-zoom dans la visionneuse
+     ------------------------------------------------------------------------ */
+  var pdContent = $("[data-project-content]");
+  if (pdContent) {
+    var PD_TARGETS = ".pd-feature, .poster, .video-facade, .story-card, .gallery > li";
+    var pdObserver = "IntersectionObserver" in window
+      ? new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (!entry.isIntersecting) return;
+            entry.target.classList.add("is-in");
+            pdObserver.unobserve(entry.target);
+          });
+        }, { threshold: 0.12, rootMargin: "0px 0px -6% 0px" })
+      : null;
+
+    var setupPdImages = function () {
+      $$(PD_TARGETS, pdContent).forEach(function (el) {
+        if (el.classList.contains("pd-anim")) return;
+        el.classList.add("pd-anim");
+        /* Décalage entre éléments voisins (grilles, galeries) */
+        var siblings = Array.prototype.filter.call(el.parentElement.children, function (c) {
+          return c.matches(PD_TARGETS);
+        });
+        var i = siblings.indexOf(el);
+        if (i > 0) el.style.setProperty("--pd-delay", Math.min(i * 110, 440) + "ms");
+        if (reducedMotion.matches || !pdObserver) el.classList.add("is-in");
+        else pdObserver.observe(el);
+      });
+    };
+
+    /* Le contenu est recloné à chaque ouverture / changement de projet */
+    new MutationObserver(setupPdImages).observe(pdContent, { childList: true });
+    setupPdImages();
+  }
+
+  var lbImg = $(".lightbox__img");
+  if (lbImg) {
+    lbImg.addEventListener("load", function () {
+      if (reducedMotion.matches) return;
+      lbImg.classList.remove("is-entering");
+      void lbImg.offsetWidth;
+      lbImg.classList.add("is-entering");
+    });
+  }
 })();

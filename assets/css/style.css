@@ -868,7 +868,7 @@ html:not(.is-preview) [data-cleared="false"] {
 }
 
 .hero-card__thumb:hover img,
-.hero-card__thumb:focus-visible img { transform: scale(1.06); }
+.hero-card__thumb:focus-visible img { transform: scale(1.04); }
 
 .hero-card__thumb .play-dot {
   position: relative;
@@ -1006,7 +1006,7 @@ html:not(.is-preview) [data-cleared="false"] {
 }
 
 .about__image-wrap:hover .about__image {
-  transform: scale(1.03);
+  transform: scale(1.02);
 }
 
 
@@ -1707,7 +1707,7 @@ html:not(.is-preview) [data-cleared="false"] {
 
 .project-card:hover .project-card__media > img,
 .project-card:focus-within .project-card__media > img {
-  transform: scale(1.04);
+  transform: scale(1.03);
 }
 
 .project-card__body {
@@ -4287,7 +4287,7 @@ dialog::backdrop {
   transition: transform var(--dur) var(--ease-out);
 }
 
-.gallery__btn:hover img { transform: scale(1.04); }
+.gallery__btn:hover img { transform: scale(1.03); }
 
 .gallery figcaption {
   margin-top: 6px;
@@ -4381,6 +4381,100 @@ dialog::backdrop {
   color: var(--teal-deep);
   font-size: 1.25rem;
   line-height: 1;
+}
+
+/* ---------- Animations des images dans le détail des projets ----------
+   1. Apparition au défilement : l'image se dévoile du bas vers le haut (rideau),
+      remonte légèrement ; décalage entre images voisines.
+   2. Survol : zoom doux dans le cadre, léger voile et icône « agrandir » sur les galeries.
+   3. Visionneuse : l'image arrive en fondu-zoom à chaque changement. */
+
+/* 1. Apparition */
+.pd-anim {
+  opacity: 0;
+  transform: translateY(32px);
+  clip-path: inset(18% 0 0 0 round var(--radius-img));
+  transition:
+    opacity 700ms var(--ease-out) var(--pd-delay, 0ms),
+    transform 900ms var(--ease-out) var(--pd-delay, 0ms),
+    clip-path 1100ms var(--ease-out) var(--pd-delay, 0ms);
+}
+
+.pd-anim.is-in {
+  opacity: 1;
+  transform: none;
+  clip-path: inset(0 0 0 0 round var(--radius-img));
+}
+
+/* L'image elle-même part d'un léger zoom et se pose */
+.pd-anim img {
+  transform: scale(1.12);
+  transition: transform 1400ms var(--ease-out) var(--pd-delay, 0ms);
+}
+
+.pd-anim.is-in img { transform: scale(1); }
+
+/* 2. Survol : zoom dans le cadre */
+.pd-feature,
+.poster {
+  overflow: hidden;
+  border-radius: var(--radius-img);
+}
+
+.project-dialog .pd-feature img,
+.project-dialog .poster img,
+.project-dialog .story-card img,
+.project-dialog .gallery__btn img,
+.project-dialog .video-facade__poster {
+  transition: transform 800ms var(--ease-out), filter 500ms var(--ease-out);
+}
+
+.project-dialog .pd-feature:hover img,
+.project-dialog .poster:hover img,
+.project-dialog .story-card:hover img,
+.project-dialog .gallery__btn:hover img,
+.project-dialog .gallery__btn:focus-visible img,
+.project-dialog .video-facade:hover .video-facade__poster {
+  transform: scale(1.06);
+}
+
+/* Galeries : voile + icône « agrandir » au survol */
+.project-dialog .gallery__btn { position: relative; }
+
+.project-dialog .gallery__btn::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M15 3h6v6'/%3E%3Cpath d='M9 21H3v-6'/%3E%3Cpath d='M21 3l-7 7'/%3E%3Cpath d='M3 21l7-7'/%3E%3C/svg%3E") center / 28px no-repeat,
+    rgba(6, 42, 43, 0.45);
+  opacity: 0;
+  transition: opacity 400ms var(--ease-out);
+  pointer-events: none;
+}
+
+.project-dialog .gallery__btn:hover::after,
+.project-dialog .gallery__btn:focus-visible::after { opacity: 1; }
+
+/* 3. Visionneuse */
+.lightbox__img.is-entering {
+  animation: lb-in 500ms var(--ease-out);
+}
+
+@keyframes lb-in {
+  from { opacity: 0; transform: scale(0.94); }
+  to { opacity: 1; transform: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pd-anim,
+  .pd-anim img {
+    opacity: 1;
+    transform: none;
+    clip-path: none;
+    transition: none;
+  }
+  .lightbox__img.is-entering { animation: none; }
 }
 
 .pd-credits {

@@ -223,7 +223,7 @@
     "gallery.mali3": "Photographie du Mali 3 (provisoire)",
     "gallery.mali4": "Photographie du Mali 4 (provisoire)",
     "gallery.uganda1": "Une femme porte une bassine rouge sur la tête au milieu des cultures en Ouganda",
-    "gallery.uganda2": "Photographie de l’Ouganda 2 (provisoire)",
+    "gallery.uganda2": "Deux employés en charlotte passent devant un mur de caisses colorées empilées, en Ouganda",
     "gallery.uganda3": "Photographie de l’Ouganda 3 (provisoire)",
     "gallery.uganda4": "Photographie de l’Ouganda 4 (provisoire)",
 
