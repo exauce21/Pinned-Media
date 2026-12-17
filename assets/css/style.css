@@ -4229,6 +4229,9 @@ dialog::backdrop {
   .site-grid { grid-template-columns: repeat(3, 1fr); }
 }
 
+/* Un seul récit : la carte occupe toute la largeur */
+.story-grid > .story-card:only-child { grid-column: 1 / -1; }
+
 .story-card {
   display: flex;
   flex-direction: column;

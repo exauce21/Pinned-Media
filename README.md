@@ -71,7 +71,7 @@ Chaque visuel manquant est un fichier SVG dans `assets/img/<section>/`. Son nom 
 
 ## 5. Médias Chemonics : publication et mode `?preview`
 
-Tous les médias du projet « USAID via Chemonics » portent l'attribut `data-cleared="false"` : la vidéo du Kenya, les deux récits de journalisme visuel et les huit photos.
+Tous les médias du projet « USAID via Chemonics » portent l'attribut `data-cleared="false"` : la vidéo du Kenya, le récit de journalisme visuel (RDC) et les huit photos.
 
 - **Par défaut**, ces médias sont masqués. Un sous-bloc dont tous les médias sont masqués disparaît entièrement, titre compris. Si les trois sous-blocs sont masqués, la partie « Explore the work » disparaît elle aussi.
 - **Avec `?preview` dans l'adresse** (par exemple `index.html?preview#work/chemonics`), ils s'affichent, encadrés en rouge, avec un badge « Not cleared for publication ».
@@ -159,7 +159,7 @@ Après la mise en ligne, remplacez dans le `<head>` les chemins `assets/img/og-i
 | `work/undp-cover.svg` | 16:10 | capture des sites UNDP |
 | `work/women-in-football-cover.svg` | 16:10 | visuel Under Her Feet |
 | `work/women-in-football-poster.svg` | 2:3 | affiche (© Pinned Media) |
-| `work/chemonics-kenya-story.svg`, `chemonics-drc-story.svg` | 16:10 | aperçus des deux récits vev.site |
+| `work/chemonics-drc-story.svg` | 16:10 | aperçu du récit vev.site (RDC) |
 | `work/chemonics-mali-01…04.svg`, `chemonics-uganda-01…04.svg` | 3:2 | photos validées, **avec légendes et crédits** |
 | `work/undp-africa-innovators.svg`, `ticad-reporting-tool.svg`, `un-sahel.svg` | 16:10 | captures des trois sites |
 | `training/creative-start-workshop.svg` | 16:10 | photo d'atelier ou projet de participant approuvé |
