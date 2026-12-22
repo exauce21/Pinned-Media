@@ -3472,8 +3472,12 @@ html:not(.js) .timeline__dot {
   .team__strip { grid-template-columns: repeat(2, 1fr); }
 }
 
+@media (min-width: 900px) {
+  .team__strip { grid-template-columns: repeat(3, 1fr); }
+}
+
 @media (min-width: 1100px) {
-  .team__strip { grid-template-columns: repeat(4, 1fr); }
+  .team__strip { grid-template-columns: repeat(5, 1fr); }
 }
 
 @media (max-width: 639px) {
@@ -3755,6 +3759,15 @@ html:not(.js) .timeline__dot {
 
 @media (min-width: 900px) {
   .footer-x__mail { justify-self: end; }
+}
+
+/* Adresse e-mail visible sous le texte d’introduction */
+.footer-x__email {
+  display: inline-block;
+  margin-top: 12px;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--white);
 }
 
 .footer-x__mail-text {

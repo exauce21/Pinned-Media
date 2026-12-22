@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
+  <rect width="800" height="1000" fill="#ECE5D8"/>
+  <circle cx="400" cy="380" r="150" fill="#0F878A" opacity="0.18"/>
+  <path d="M150 1000c0-180 112-300 250-300s250 120 250 300z" fill="#0F878A" opacity="0.18"/>
+  <text x="400" y="430" text-anchor="middle" font-family="Cinzel, 'Times New Roman', serif" font-size="140" fill="#0B6466">E</text>
+</svg>

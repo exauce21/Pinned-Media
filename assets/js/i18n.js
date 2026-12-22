@@ -297,7 +297,7 @@
 
     /* ---------- Équipe ---------- */
     "team.title": "Rencontrez l’équipe",
-    "team.intro": "Voici les quatre personnes que vous rencontrerez le plus probablement lors de votre premier contact. Derrière elles, une large équipe de réalisateurs, de producteurs, de designers et de créatifs locaux, en Afrique et dans la diaspora, se constitue autour de chaque projet.",
+    "team.intro": "Notre équipe principale réunit des compétences en journalisme, en réalisation, en gestion de production, en design numérique et en technologie. Nous collaborons avec un réseau plus large de professionnels de la création, en constituant des équipes spécialisées selon les besoins de chaque projet.",
     "team.bk.role": "Fondatrice et productrice exécutive",
     "team.bk.bio": "Née au Congo, Benedicte est journaliste multimédia et productrice ; elle a notamment travaillé pour la BBC, ITN/ITV News, The Independent et New African Woman. À travers Pinned Media, Pin Africa et Acquire by Pin Africa, elle défend les voix africaines et sous-représentées. Son approche journalistique fonde notre engagement envers les vraies personnes, la finesse culturelle et la force du récit visuel.",
     "team.bk.alt": "Portrait de Benedicte Kalombo (provisoire)",
@@ -310,10 +310,14 @@
     "team.jd.role": "Responsable des opérations de production",
     "team.jd.bio": "Janette veille à l’organisation des productions en coulisses : budgets, suivi des projets, coordination des lieux, des équipes et des échanges avec les clients. Elle apporte la planification et le pilotage qui permettent à nos équipes de travailler sans accroc d’un lieu à l’autre.",
     "team.jd.alt": "Portrait de Janette Daramy (provisoire)",
+    "team.ex.role": "Développeur web et designer numérique",
+    "team.ex.bio": "Basé en France, Exaucé allie design de marque et développement web, et accompagne les projets de la conception jusqu’à la livraison finale. Depuis 2020, il travaille avec des clients variés, pour lesquels il conçoit identités visuelles, systèmes de marque et sites web accessibles. Il met cette expertise créative et technique au service de Pinned Media, en façonnant des expériences numériques qui allient singularité visuelle, fonctionnalité et performance.",
+    "team.ex.alt": "Portrait d’Exaucé (provisoire)",
 
     /* ---------- Contact ---------- */
-    "contact.title": "Racontons votre histoire",
-    "contact.intro": "Vous cherchez une agence de production et de communication ? Parlez-nous de vos objectifs, de votre public et de votre budget. Nous menons des projets, des campagnes et des missions d’agence mensuelles, en français et en anglais.",
+    "contact.title": "Construisons quelque chose qui compte.",
+    "contact.intro": "Vous préparez une production, une campagne de communication ou un projet numérique ? Parlez-nous de vos objectifs et de la manière dont nous pouvons vous aider à les concrétiser.",
+    "contact.cta": "Parlons de votre projet",
     "contact.portfolio": "Découvrir le portfolio de Benedicte",
 
     /* ---------- Confidentialité ---------- */
