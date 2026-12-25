@@ -142,14 +142,15 @@
     /* ---------- Trois marques ---------- */
     "brands.title": "Une production adossée au journalisme et au développement des talents",
     "brands.text": "Fondées par Benedicte Kalombo, les trois plateformes ont des équipes distinctes et des expertises complémentaires. Leur collaboration relie la production sur commande au regard éditorial et à des opportunités de développement pour les talents locaux.",
+    "brands.visit": "Découvrir le site",
     "brands.pm.role": "Production",
-    "brands.pm.text": "Services de production et de communication sur commande.",
+    "brands.pm.text": "Production sur commande, expériences numériques et communication stratégique.",
     "brands.pm.alt": "Logo Pinned Media (provisoire)",
-    "brands.pa.role": "Journalisme",
-    "brands.pa.text": "Journalisme indépendant, recherche de sujets et publication.",
+    "brands.pa.role": "Héritage éditorial",
+    "brands.pa.text": "Un ensemble de journalisme africain indépendant, de récits éditoriaux et de publications.",
     "brands.pa.alt": "Logo Pin Africa (provisoire)",
-    "brands.ac.role": "Talents",
-    "brands.ac.text": "Formation, mentorat et développement des talents émergents.",
+    "brands.ac.role": "Développement des talents",
+    "brands.ac.text": "Formation au journalisme, mentorat et initiatives de développement des médias.",
     "brands.ac.alt": "Logo Acquire by Pin Africa (provisoire)",
 
     /* ---------- Réalisations (cartes) ---------- */

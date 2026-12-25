@@ -1609,10 +1609,27 @@ html:not(.is-preview) [data-cleared="false"] {
   line-height: 1.25;
 }
 
-.brand-card p:last-child {
+.brand-card__text {
   color: var(--muted);
   font-size: 0.9375rem;
 }
+
+/* Logo et nom cliquables (sites externes) */
+.brand-card__logo-link { justify-self: start; }
+
+.brand-card__link {
+  color: inherit;
+  text-decoration: none;
+}
+
+.brand-card__link:hover,
+.brand-card__link:focus-visible {
+  color: var(--teal-deep);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.brand-card__visit { justify-self: start; }
 
 @media (min-width: 900px) {
   .brand-strip {
