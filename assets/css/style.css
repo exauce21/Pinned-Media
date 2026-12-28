@@ -2399,6 +2399,95 @@ html:not(.is-preview) [data-cleared="false"] {
   }
 }
 
+/* ---------- 6f. Selected work — deux catégories de portfolio ----------
+   Liens d'accès rapide en haut, puis un groupe par catégorie
+   (numéro + titre + nombre de projets, filet clair, rangée de panneaux). */
+.work__filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: clamp(32px, 4vw, 48px);
+}
+
+.work__filter {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  padding: 6px 20px 6px 6px;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  border-radius: var(--radius-pill);
+  color: var(--white);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color var(--dur) var(--ease-out), border-color var(--dur) var(--ease-out);
+}
+
+.work__filter-num {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.14);
+  font-size: 0.75rem;
+  letter-spacing: 0.04em;
+  transition: background-color var(--dur) var(--ease-out);
+}
+
+.work__filter:hover,
+.work__filter:focus-visible {
+  border-color: var(--white);
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.work__filter:hover .work__filter-num,
+.work__filter:focus-visible .work__filter-num { background: var(--red); }
+
+.work__group + .work__group { margin-top: clamp(56px, 7vw, 96px); }
+
+.work__cat {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px 16px;
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.22);
+}
+
+.work__cat-num {
+  font-family: var(--font-display);
+  font-size: 1rem;
+  color: var(--teal-light);
+  letter-spacing: 0.08em;
+}
+
+.work__cat-title {
+  font-size: clamp(1.5rem, 2.6vw, 2.25rem);
+  line-height: 1.15;
+  color: var(--white);
+}
+
+.work__cat-count {
+  margin-left: auto;
+  font-size: var(--fs-small);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+/* Les panneaux suivent les couvertures portrait (3:4) */
+/* Tablette / tactile : 3 projets sur une ligne, 4 projets en 2 × 2 */
+@media (min-width: 900px) {
+  .work--panels .work__grid--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+@media (min-width: 1100px) and (hover: hover) {
+  .work--panels .work__grid { height: clamp(520px, 66vh, 640px); }
+}
+
 /* Combine l'apparition au scroll et l'élargissement */
 .js .work--panels .project-card.reveal {
   transition:
@@ -4360,6 +4449,16 @@ dialog::backdrop {
 
 /* Galerie en 16:9 (images de film) */
 .gallery--wide img { aspect-ratio: 16 / 9; object-fit: cover; }
+
+/* Planches de projets numériques (portrait 3:4) */
+.gallery--portrait .gallery__btn img { aspect-ratio: 3 / 4; }
+
+@media (min-width: 900px) {
+  .gallery--portrait { grid-template-columns: repeat(4, 1fr); }
+}
+
+/* Bouton « Visit website » sous le chapô d'un projet */
+.pd-visit { justify-self: start; }
 
 @media (min-width: 640px) {
   .gallery--wide { grid-template-columns: repeat(3, 1fr); }

@@ -58,7 +58,7 @@ L'ordre des cartes détermine l'ordre des boutons « Previous / Next project ».
 
 Chaque visuel manquant est un fichier SVG dans `assets/img/<section>/`. Son nom correspond à son emplacement, et ses proportions et son libellé sont écrits dedans.
 
-1. Déposez la photo dans le même dossier, de préférence en `.jpg` ou `.webp` et aux mêmes proportions (par exemple `work/fifa-cover.jpg`).
+1. Déposez la photo dans le même dossier, de préférence en `.jpg` ou `.webp` et aux mêmes proportions (par exemple `work/cover-fifa.jpg`).
 2. Dans `index.html`, mettez à jour `src`, puis `width` et `height` (dimensions réelles, pour éviter les sauts de mise en page).
 3. Mettez à jour le texte `alt` en anglais, et sa traduction (clé `data-i18n-alt`) dans `i18n.js`. Retirez la mention « (placeholder) ».
 4. Mettez à jour le crédit affiché (`<figcaption class="credit">`) s'il y en a un.
@@ -77,7 +77,7 @@ Tous les médias du projet « USAID via Chemonics » portent l'attribut `data-cl
 - **Avec `?preview` dans l'adresse** (par exemple `index.html?preview#work/chemonics`), ils s'affichent, encadrés en rouge, avec un badge « Not cleared for publication ».
 - **Pour publier un média,** passez son attribut à `data-cleared="true"`.
 
-La couverture de la carte Chemonics (`work/chemonics-cover`) n'est pas soumise à ce filtre : n'y placez qu'un visuel déjà validé.
+La couverture de la carte Chemonics (`work/cover-usaid.jpg`) n'est pas soumise à ce filtre : n'y placez qu'un visuel déjà validé.
 
 ## 6. Activer le bouton du portfolio et les liens UNDP
 
@@ -154,10 +154,8 @@ Après la mise en ligne, remplacez dans le `<head>` les chemins `assets/img/og-i
 | `services/what-we-do-cover.svg` | 4:5 | photo BTS, fond de la carte « What we do » |
 | `services/films.svg`, `comms.svg`, `photo-interactive.svg`, `talent.svg` | 16:10 | une photo par métier |
 | `services/why-countries.svg`, `why-real-people.svg` | 4:5 | fonds des cartes « Why partners » |
-| `work/fifa-cover.svg` | 21:9 | film still ou poster du trailer FIFA |
-| `work/chemonics-cover.svg` | 16:10 | couverture **validée pour publication** |
-| `work/undp-cover.svg` | 16:10 | capture des sites UNDP |
-| `work/women-in-football-cover.svg` | 16:10 | visuel Under Her Feet |
+| `work/cover-<projet>.jpg` (fifa, usaid, uk, undp, pin-africa, acquire, inside-out) | 3:4 | couvertures portrait des cartes « Selected work » (1080 × 1440) ; celle de Chemonics doit être **validée pour publication** |
+| `work/<projet>/web/<projet>-01…09.jpg` (pin-africa, acquire, inside-out) | 3:4 | planches des projets numériques (1200 × 1600), copies optimisées des originaux |
 | `work/women-in-football-poster.svg` | 2:3 | affiche (© Pinned Media) |
 | `work/chemonics-drc-story.svg` | 16:10 | aperçu du récit vev.site (RDC) |
 | `work/chemonics-mali-01…04.svg`, `chemonics-uganda-01…04.svg` | 3:2 | photos validées, **avec légendes et crédits** |

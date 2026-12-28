@@ -214,15 +214,25 @@
           <p class="reveal" data-i18n="work.intro">Our work spans international productions and regional projects for FIFA, USAID via Chemonics, UNDP Africa and UN Sahel, and digital storytelling.</p>
         </header>
         
-        <div class="work__grid" data-work-track>
-          <!-- Projet 1 : FIFA (carte large 21:9). Détail : <template id="project-fifa"> plus bas -->
+        <nav class="work__filters reveal" aria-label="Portfolio categories" data-i18n-aria-label="work.catNav">
+          <a class="work__filter" href="#work-film"><span class="work__filter-num" aria-hidden="true">01</span><span data-i18n="work.cat.film">Film &amp; Multimedia Production</span></a>
+          <a class="work__filter" href="#work-digital"><span class="work__filter-num" aria-hidden="true">02</span><span data-i18n="work.cat.digital">Digital Projects &amp; Experiences</span></a>
+        </nav>
+
+        <section class="work__group" id="work-film" aria-labelledby="work-cat-film">
+          <header class="work__cat reveal">
+            <span class="work__cat-num" aria-hidden="true">01</span>
+            <h3 class="work__cat-title" id="work-cat-film" data-i18n="work.cat.film">Film &amp; Multimedia Production</h3>
+            <p class="work__cat-count" data-i18n="work.cat.filmCount">3 projects</p>
+          </header>
+          <div class="work__grid work__grid--3" data-work-track>
           <article class="project-card reveal" data-project="fifa">
             <div class="project-card__media">
-              <img src="assets/img/work/fifa-cover.jpg" alt="Africa Stories film still (placeholder)" data-i18n-alt="work.fifa.alt" width="1680" height="720" loading="lazy">
+              <img src="assets/img/work/cover-fifa.jpg" alt="Two Africa Stories players in red and white kits, seen from behind" data-i18n-alt="work.fifa.alt" width="1080" height="1440" loading="lazy">
             </div>
             <div class="project-card__body">
               <ul class="chip-list project-card__client"><li class="chip">FIFA</li></ul>
-              <h3 class="project-card__title">Africa Stories</h3>
+              <h4 class="project-card__title">Africa Stories</h4>
               <p class="project-card__summary" data-i18n="work.fifa.summary">A short documentary series exploring how football unites people and communities across Africa.</p>
               <ul class="chip-list project-card__countries" aria-label="Countries" data-i18n-aria-label="ui.countries"><li class="chip chip--country" data-i18n="country.kenya">Kenya</li><li class="chip chip--country" data-i18n="country.nigeria">Nigeria</li><li class="chip chip--country" data-i18n="country.morocco">Morocco</li><li class="chip chip--country" data-i18n="country.senegal">Senegal</li></ul>
               <button type="button" class="btn btn--ghost project-card__btn" data-open-project="fifa" aria-haspopup="dialog">
@@ -230,15 +240,13 @@
               </button>
             </div>
           </article>
-
-          <!-- Projet 2 : USAID via Chemonics. La couverture doit être un visuel validé pour publication -->
           <article class="project-card reveal" data-project="chemonics">
             <div class="project-card__media">
-              <img src="assets/img/work/chemonics-cover.jpg" alt="Livelihoods and resilience project (placeholder)" data-i18n-alt="work.chemonics.alt" width="1280" height="800" loading="lazy">
+              <img src="assets/img/work/cover-usaid.jpg" alt="A woman in layered beaded necklaces preparing fish in a grassy field" data-i18n-alt="work.chemonics.alt" width="1080" height="1440" loading="lazy">
             </div>
             <div class="project-card__body">
               <ul class="chip-list project-card__client"><li class="chip">USAID via Chemonics</li></ul>
-              <h3 class="project-card__title" data-i18n="work.chemonics.title">Stories of livelihoods and resilience across four African countries</h3>
+              <h4 class="project-card__title" data-i18n="work.chemonics.title">Stories of livelihoods and resilience across four African countries</h4>
               <p class="project-card__summary" data-i18n="work.chemonics.summary">Films, visual journalism and photography on livelihoods and resilience in Kenya, DRC, Mali and Uganda.</p>
               <ul class="chip-list project-card__countries" aria-label="Countries" data-i18n-aria-label="ui.countries"><li class="chip chip--country" data-i18n="country.kenya">Kenya</li><li class="chip chip--country" data-i18n="country.drcShort">DRC</li><li class="chip chip--country" data-i18n="country.mali">Mali</li><li class="chip chip--country" data-i18n="country.uganda">Uganda</li></ul>
               <button type="button" class="btn btn--ghost project-card__btn" data-open-project="chemonics" aria-haspopup="dialog">
@@ -246,31 +254,13 @@
               </button>
             </div>
           </article>
-
-          <!-- Projet 3 : UNDP -->
-          <article class="project-card reveal" data-project="undp">
-            <div class="project-card__media">
-              <img src="assets/img/work/undp-cover.jpg" alt="United Nations digital projects (placeholder)" data-i18n-alt="work.undp.alt" width="1280" height="800" loading="lazy">
-            </div>
-            <div class="project-card__body">
-              <ul class="chip-list project-card__client"><li class="chip">UNDP</li></ul>
-              <h3 class="project-card__title" data-i18n="work.undp.title">Making development stories accessible</h3>
-              <p class="project-card__summary" data-i18n="work.undp.summary">Digital projects across UNDP Africa, TICAD and the UN’s Sahel work, combining storytelling, reporting tools and staff training.</p>
-              <ul class="chip-list project-card__countries" aria-label="Countries" data-i18n-aria-label="ui.countries"><li class="chip chip--country" data-i18n="country.senegal">Senegal</li></ul>
-              <button type="button" class="btn btn--ghost project-card__btn" data-open-project="undp" aria-haspopup="dialog">
-                <span class="btn__dot" aria-hidden="true"></span><span data-i18n="ui.viewProject">View project</span><span class="sr-only">: UNDP</span>
-              </button>
-            </div>
-          </article>
-
-          <!-- Projet 4 : Women in Football -->
           <article class="project-card reveal" data-project="women-in-football">
             <div class="project-card__media">
-              <img src="assets/img/work/women-in-football-cover.jpg" alt="Women in Football — Under Her Feet poster (placeholder)" data-i18n-alt="work.wif.alt" width="1280" height="800" loading="lazy">
+              <img src="assets/img/work/cover-uk.jpg" alt="A smiling young athlete wearing a row of medals" data-i18n-alt="work.wif.alt" width="1080" height="1440" loading="lazy">
             </div>
             <div class="project-card__body">
               <ul class="chip-list project-card__client"><li class="chip chip--red" data-i18n="ui.originalDev">Original development</li></ul>
-              <h3 class="project-card__title">Women in Football — Under Her Feet</h3>
+              <h4 class="project-card__title">Women in Football — Under Her Feet</h4>
               <p class="project-card__summary" data-i18n="work.wif.summary">Three short documentaries on the women and communities shaping grassroots football in the UK.</p>
               <ul class="chip-list project-card__countries" aria-label="Countries" data-i18n-aria-label="ui.countries"><li class="chip chip--country" data-i18n="country.uk">United Kingdom</li></ul>
               <button type="button" class="btn btn--ghost project-card__btn" data-open-project="women-in-football" aria-haspopup="dialog">
@@ -278,6 +268,72 @@
               </button>
             </div>
           </article>
+          </div>
+        </section>
+
+        <section class="work__group" id="work-digital" aria-labelledby="work-cat-digital">
+          <header class="work__cat reveal">
+            <span class="work__cat-num" aria-hidden="true">02</span>
+            <h3 class="work__cat-title" id="work-cat-digital" data-i18n="work.cat.digital">Digital Projects &amp; Experiences</h3>
+            <p class="work__cat-count" data-i18n="work.cat.digitalCount">4 projects</p>
+          </header>
+          <div class="work__grid work__grid--4" data-work-track>
+          <article class="project-card reveal" data-project="undp">
+            <div class="project-card__media">
+              <img src="assets/img/work/cover-undp.jpg" alt="A health worker wearing a face mask printed with a map of Africa" data-i18n-alt="work.undp.alt" width="1080" height="1440" loading="lazy">
+            </div>
+            <div class="project-card__body">
+              <ul class="chip-list project-card__client"><li class="chip">UNDP</li></ul>
+              <h4 class="project-card__title" data-i18n="work.undp.title">Digital solutions for international development</h4>
+              <p class="project-card__summary" data-i18n="work.undp.summary">Digital projects supporting international development communications, knowledge sharing and stakeholder engagement.</p>
+              <ul class="chip-list project-card__countries" aria-label="Countries" data-i18n-aria-label="ui.countries"><li class="chip chip--country" data-i18n="country.senegal">Senegal</li></ul>
+              <button type="button" class="btn btn--ghost project-card__btn" data-open-project="undp" aria-haspopup="dialog">
+                <span class="btn__dot" aria-hidden="true"></span><span data-i18n="ui.viewProject">View project</span><span class="sr-only">: UNDP</span>
+              </button>
+            </div>
+          </article>
+          <article class="project-card reveal" data-project="pin-africa">
+            <div class="project-card__media">
+              <img src="assets/img/work/cover-pin-africa.jpg" alt="The Pin Africa website displayed on a laptop" data-i18n-alt="work.pa.alt" width="1080" height="1440" loading="lazy">
+            </div>
+            <div class="project-card__body">
+              <ul class="chip-list project-card__client"><li class="chip">Pin Africa</li></ul>
+              <h4 class="project-card__title" data-i18n="work.pa.title">Digital media and editorial storytelling</h4>
+              <p class="project-card__summary" data-i18n="work.pa.summary">A digital media platform showcasing African perspectives through journalism, film, photography and interactive storytelling.</p>
+              <button type="button" class="btn btn--ghost project-card__btn" data-open-project="pin-africa" aria-haspopup="dialog">
+                <span class="btn__dot" aria-hidden="true"></span><span data-i18n="ui.viewProject">View project</span><span class="sr-only">: Pin Africa</span>
+              </button>
+            </div>
+          </article>
+          <article class="project-card reveal" data-project="acquire">
+            <div class="project-card__media">
+              <img src="assets/img/work/cover-acquire.jpg" alt="The Acquire by Pin Africa website displayed on a laptop" data-i18n-alt="work.ac.alt" width="1080" height="1440" loading="lazy">
+            </div>
+            <div class="project-card__body">
+              <ul class="chip-list project-card__client"><li class="chip">Acquire by Pin Africa</li></ul>
+              <h4 class="project-card__title" data-i18n="work.ac.title">Digital learning and media development</h4>
+              <p class="project-card__summary" data-i18n="work.ac.summary">A digital platform showcasing journalism training, educational resources and media development initiatives for emerging African storytellers.</p>
+              <button type="button" class="btn btn--ghost project-card__btn" data-open-project="acquire" aria-haspopup="dialog">
+                <span class="btn__dot" aria-hidden="true"></span><span data-i18n="ui.viewProject">View project</span><span class="sr-only">: Acquire by Pin Africa</span>
+              </button>
+            </div>
+          </article>
+          <article class="project-card reveal" data-project="inside-out">
+            <div class="project-card__media">
+              <img src="assets/img/work/cover-inside-out.jpg" alt="The Inside Out Mission website displayed on a laptop" data-i18n-alt="work.io.alt" width="1080" height="1440" loading="lazy">
+            </div>
+            <div class="project-card__body">
+              <ul class="chip-list project-card__client"><li class="chip">Inside Out Mission</li></ul>
+              <h4 class="project-card__title" data-i18n="work.io.title">Community engagement website</h4>
+              <p class="project-card__summary" data-i18n="work.io.summary">A digital presence for a London-based Christian community outreach initiative.</p>
+              <ul class="chip-list project-card__countries" aria-label="Countries" data-i18n-aria-label="ui.countries"><li class="chip chip--country" data-i18n="country.uk">United Kingdom</li></ul>
+              <button type="button" class="btn btn--ghost project-card__btn" data-open-project="inside-out" aria-haspopup="dialog">
+                <span class="btn__dot" aria-hidden="true"></span><span data-i18n="ui.viewProject">View project</span><span class="sr-only">: Inside Out Mission</span>
+              </button>
+            </div>
+          </article>
+          </div>
+        </section>
         </div>
       </div>
     </section>
@@ -943,7 +999,7 @@
       <ul class="chip-list"><li class="chip">UNDP</li></ul>
       <h2 class="pd-title" id="project-dialog-title" data-i18n="work.undp.title">Making development stories accessible</h2>
     </header>
-    <p class="pd-intro" data-i18n="work.undp.summary">Digital projects across UNDP Africa, TICAD and the UN’s Sahel work, combining storytelling, reporting tools and staff training.</p>
+    <p class="pd-intro" data-i18n="work.undp.intro">Digital projects supporting international development communications, knowledge sharing and stakeholder engagement. Our work across UNDP Africa, TICAD and the UN’s Sahel initiatives combined digital storytelling, reporting tools and staff training.</p>
     <ol class="pd-blocks">
       <li class="pd-block">
         <h3 class="pd-block__title"><span class="pd-block__num" aria-hidden="true">01</span><span data-i18n="label.brief">The brief</span></h3>
@@ -1081,6 +1137,105 @@
       <dl class="credits">
         <div><dt data-i18n="credit.type">Project type</dt><dd data-i18n="wif.type">Pinned Media original development project</dd></div>
         <div><dt data-i18n="credit.production">Production</dt><dd>Pinned Media</dd></div>
+      </dl>
+    </section>
+  </template>
+
+  <!-- ===== PROJET : PIN AFRICA ===== -->
+  <template id="project-pin-africa">
+    <header class="pd-head">
+      <ul class="chip-list"><li class="chip">Pin Africa</li></ul>
+      <h2 class="pd-title" id="project-dialog-title" data-i18n="work.pa.title">Digital media and editorial storytelling</h2>
+    </header>
+    <p class="pd-intro" data-i18n="work.pa.intro">A digital media platform showcasing African perspectives through journalism, film, photography and interactive storytelling. The website brings together selected editorial work and campaigns, preserving a portfolio of stories that challenge narrow portrayals of Africa.</p>
+    <a class="btn btn--primary pd-visit" href="https://pin-africa.com/" target="_blank" rel="noopener"><span class="btn__dot" aria-hidden="true"></span><span data-i18n="ui.visitWebsite">Visit website</span><span class="sr-only" data-i18n="ui.newTab">(opens in a new tab)</span></a>
+    <div class="pd-media">
+      <div class="media-group">
+        <h3 class="pd-sub" data-i18n="ui.sampleOfWork">Sample of work</h3>
+        <ul class="gallery gallery--portrait" data-gallery="pin-africa">
+          <li><figure><button type="button" class="gallery__btn"><img src="assets/img/work/pin-africa/web/pin-africa-01.jpg" alt="Pin Africa values as labels: African agency, integrity, dignity, creativity and public interest" data-i18n-alt="pa.slide1" width="1200" height="1600" loading="lazy"></button></figure></li>
+          <li><figure><button type="button" class="gallery__btn"><img src="assets/img/work/pin-africa/web/pin-africa-02.jpg" alt="Pin Africa colour palette" data-i18n-alt="pa.slide2" width="1200" height="1600" loading="lazy"></button></figure></li>
+          <li><figure><button type="button" class="gallery__btn"><img src="assets/img/work/pin-africa/web/pin-africa-03.jpg" alt="Pin Africa logo mark on a coral background" data-i18n-alt="pa.slide3" width="1200" height="1600" loading="lazy"></button></figure></li>
+          <li><figure><button type="button" class="gallery__btn"><img src="assets/img/work/pin-africa/web/pin-africa-04.jpg" alt="Pin Africa logo" data-i18n-alt="pa.slide4" width="1200" height="1600" loading="lazy"></button></figure></li>
+          <li><figure><button type="button" class="gallery__btn"><img src="assets/img/work/pin-africa/web/pin-africa-05.jpg" alt="Pin Africa Instagram profile on a phone" data-i18n-alt="pa.slide5" width="1200" height="1600" loading="lazy"></button></figure></li>
+          <li><figure><button type="button" class="gallery__btn"><img src="assets/img/work/pin-africa/web/pin-africa-06.jpg" alt="Portraits of the Pin Africa team" data-i18n-alt="pa.slide6" width="1200" height="1600" loading="lazy"></button></figure></li>
+          <li><figure><button type="button" class="gallery__btn"><img src="assets/img/work/pin-africa/web/pin-africa-07.jpg" alt="Rubik typeface used for the Pin Africa brand" data-i18n-alt="pa.slide7" width="1200" height="1600" loading="lazy"></button></figure></li>
+          <li><figure><button type="button" class="gallery__btn"><img src="assets/img/work/pin-africa/web/pin-africa-08.jpg" alt="Pin Africa website pages on desktop and mobile" data-i18n-alt="pa.slide8" width="1200" height="1600" loading="lazy"></button></figure></li>
+        </ul>
+      </div>
+    </div>
+    <section class="pd-credits" aria-labelledby="credits-pin-africa">
+      <h3 class="pd-sub" id="credits-pin-africa" data-i18n="ui.credits">Credits</h3>
+      <dl class="credits">
+        <div><dt data-i18n="credit.client">Client</dt><dd>Pin Africa</dd></div>
+        <div><dt data-i18n="credit.webDesign">Design and development</dt><dd>Pinned Media</dd></div>
+        <div><dt data-i18n="credit.website">Website</dt><dd><a class="link-external" href="https://pin-africa.com/" target="_blank" rel="noopener">pin-africa.com<span class="sr-only" data-i18n="ui.newTab">(opens in a new tab)</span></a></dd></div>
+      </dl>
+    </section>
+  </template>
+
+  <!-- ===== PROJET : ACQUIRE BY PIN AFRICA ===== -->
+  <template id="project-acquire">
+    <header class="pd-head">
+      <ul class="chip-list"><li class="chip">Acquire by Pin Africa</li></ul>
+      <h2 class="pd-title" id="project-dialog-title" data-i18n="work.ac.title">Digital learning and media development</h2>
+    </header>
+    <p class="pd-intro" data-i18n="work.ac.intro">A digital platform showcasing journalism training, educational resources and media development initiatives for emerging African storytellers. The website presents past courses, partnerships, reporting projects and the impact of its capacity-building work.</p>
+    <a class="btn btn--primary pd-visit" href="https://acquire.pin-africa.com/" target="_blank" rel="noopener"><span class="btn__dot" aria-hidden="true"></span><span data-i18n="ui.visitWebsite">Visit website</span><span class="sr-only" data-i18n="ui.newTab">(opens in a new tab)</span></a>
+    <div class="pd-media">
+      <div class="media-group">
+        <h3 class="pd-sub" data-i18n="ui.sampleOfWork">Sample of work</h3>
+        <ul class="gallery gallery--portrait" data-gallery="acquire">
+          <li><figure><button type="button" class="gallery__btn"><img src="assets/img/work/acquire/web/acquire-01.jpg" alt="Map of Africa with portraits of Acquire storytellers" data-i18n-alt="ac.slide1" width="1200" height="1600" loading="lazy"></button></figure></li>
+          <li><figure><button type="button" class="gallery__btn"><img src="assets/img/work/acquire/web/acquire-02.jpg" alt="Acquire colour palette" data-i18n-alt="ac.slide2" width="1200" height="1600" loading="lazy"></button></figure></li>
+          <li><figure><button type="button" class="gallery__btn"><img src="assets/img/work/acquire/web/acquire-03.jpg" alt="Acquire by Pin Africa logo" data-i18n-alt="ac.slide3" width="1200" height="1600" loading="lazy"></button></figure></li>
+          <li><figure><button type="button" class="gallery__btn"><img src="assets/img/work/acquire/web/acquire-04.jpg" alt="Acquire by Pin Africa logo on a teal background" data-i18n-alt="ac.slide4" width="1200" height="1600" loading="lazy"></button></figure></li>
+          <li><figure><button type="button" class="gallery__btn"><img src="assets/img/work/acquire/web/acquire-05.jpg" alt="Acquire website pages on desktop and mobile" data-i18n-alt="ac.slide5" width="1200" height="1600" loading="lazy"></button></figure></li>
+          <li><figure><button type="button" class="gallery__btn"><img src="assets/img/work/acquire/web/acquire-06.jpg" alt="Rubik typeface used for the Acquire brand" data-i18n-alt="ac.slide6" width="1200" height="1600" loading="lazy"></button></figure></li>
+          <li><figure><button type="button" class="gallery__btn"><img src="assets/img/work/acquire/web/acquire-07.jpg" alt="Acquire values: integrity, African agency, access and inclusion, public interest and collaboration" data-i18n-alt="ac.slide7" width="1200" height="1600" loading="lazy"></button></figure></li>
+          <li><figure><button type="button" class="gallery__btn"><img src="assets/img/work/acquire/web/acquire-08.jpg" alt="The Acquire website displayed on a laptop" data-i18n-alt="ac.slide8" width="1200" height="1600" loading="lazy"></button></figure></li>
+        </ul>
+      </div>
+    </div>
+    <section class="pd-credits" aria-labelledby="credits-acquire">
+      <h3 class="pd-sub" id="credits-acquire" data-i18n="ui.credits">Credits</h3>
+      <dl class="credits">
+        <div><dt data-i18n="credit.client">Client</dt><dd>Acquire by Pin Africa</dd></div>
+        <div><dt data-i18n="credit.webDesign">Design and development</dt><dd>Pinned Media</dd></div>
+        <div><dt data-i18n="credit.website">Website</dt><dd><a class="link-external" href="https://acquire.pin-africa.com/" target="_blank" rel="noopener">acquire.pin-africa.com<span class="sr-only" data-i18n="ui.newTab">(opens in a new tab)</span></a></dd></div>
+      </dl>
+    </section>
+  </template>
+
+  <!-- ===== PROJET : INSIDE OUT MISSION ===== -->
+  <template id="project-inside-out">
+    <header class="pd-head">
+      <ul class="chip-list"><li class="chip">Inside Out Mission</li></ul>
+      <h2 class="pd-title" id="project-dialog-title" data-i18n="work.io.title">Community engagement website</h2>
+    </header>
+    <p class="pd-intro" data-i18n="work.io.intro">A digital presence for a London-based Christian community outreach initiative. The website communicates its mission, introduces its activities and provides accessible pathways for community participation, engagement and support.</p>
+    <a class="btn btn--primary pd-visit" href="https://insideoutmission.org/" target="_blank" rel="noopener"><span class="btn__dot" aria-hidden="true"></span><span data-i18n="ui.visitWebsite">Visit website</span><span class="sr-only" data-i18n="ui.newTab">(opens in a new tab)</span></a>
+    <div class="pd-media">
+      <div class="media-group">
+        <h3 class="pd-sub" data-i18n="ui.sampleOfWork">Sample of work</h3>
+        <ul class="gallery gallery--portrait" data-gallery="inside-out">
+          <li><figure><button type="button" class="gallery__btn"><img src="assets/img/work/inside-out/web/inside-out-01.jpg" alt="Inside Out wave emblem" data-i18n-alt="io.slide1" width="1200" height="1600" loading="lazy"></button></figure></li>
+          <li><figure><button type="button" class="gallery__btn"><img src="assets/img/work/inside-out/web/inside-out-02.jpg" alt="Inside Out logo variations" data-i18n-alt="io.slide2" width="1200" height="1600" loading="lazy"></button></figure></li>
+          <li><figure><button type="button" class="gallery__btn"><img src="assets/img/work/inside-out/web/inside-out-03.jpg" alt="Inside Out logo" data-i18n-alt="io.slide3" width="1200" height="1600" loading="lazy"></button></figure></li>
+          <li><figure><button type="button" class="gallery__btn"><img src="assets/img/work/inside-out/web/inside-out-04.jpg" alt="Free Bibles and Your Verse logos" data-i18n-alt="io.slide4" width="1200" height="1600" loading="lazy"></button></figure></li>
+          <li><figure><button type="button" class="gallery__btn"><img src="assets/img/work/inside-out/web/inside-out-05.jpg" alt="Inside Out website pages on desktop and mobile" data-i18n-alt="io.slide5" width="1200" height="1600" loading="lazy"></button></figure></li>
+          <li><figure><button type="button" class="gallery__btn"><img src="assets/img/work/inside-out/web/inside-out-06.jpg" alt="Inside Out printed materials: flyer, bookmark and Bible" data-i18n-alt="io.slide6" width="1200" height="1600" loading="lazy"></button></figure></li>
+          <li><figure><button type="button" class="gallery__btn"><img src="assets/img/work/inside-out/web/inside-out-07.jpg" alt="Montserrat typeface and Inside Out colour palette" data-i18n-alt="io.slide7" width="1200" height="1600" loading="lazy"></button></figure></li>
+          <li><figure><button type="button" class="gallery__btn"><img src="assets/img/work/inside-out/web/inside-out-08.jpg" alt="The Inside Out website displayed on a laptop" data-i18n-alt="io.slide8" width="1200" height="1600" loading="lazy"></button></figure></li>
+        </ul>
+      </div>
+    </div>
+    <section class="pd-credits" aria-labelledby="credits-inside-out">
+      <h3 class="pd-sub" id="credits-inside-out" data-i18n="ui.credits">Credits</h3>
+      <dl class="credits">
+        <div><dt data-i18n="credit.client">Client</dt><dd>Inside Out Mission</dd></div>
+        <div><dt data-i18n="credit.webDesign">Design and development</dt><dd>Pinned Media</dd></div>
+        <div><dt data-i18n="credit.website">Website</dt><dd><a class="link-external" href="https://insideoutmission.org/" target="_blank" rel="noopener">insideoutmission.org<span class="sr-only" data-i18n="ui.newTab">(opens in a new tab)</span></a></dd></div>
       </dl>
     </section>
   </template>
